@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paper Rocket | Digital Marketing Agency</title>
+<meta name="description" content="Paper Rocket is a Gurgaon digital marketing agency offering social media management, influencer marketing, SEO, Google Ads and creative services.">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ font-family:Arial,sans-serif;
+ background:#0e0b1c;color:#fff;
+ line-height:1.6;
+}
+a{text-decoration:none;color:inherit}
+.container{width:90%;max-width:1150px;margin:auto}
+.gradient{
+ background:linear-gradient(110deg,#ff4f9a,#8c50ff,#398cff);
+}
+header{
+ padding:20px 0;position:sticky;top:0;
+ background:#100d20ee;backdrop-filter:blur(15px);
+ z-index:10;border-bottom:1px solid #ffffff15;
+}
+nav{display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:25px;font-weight:900;letter-spacing:-1px}
+.logo span{color:#ff64b0}
+.navlinks{display:flex;gap:25px;font-size:14px}
+.navlinks a:hover{color:#ff65b1}
+.hero{
+ padding:100px 0 90px;text-align:center;
+ background:
+ radial-gradient(ellipse at 20% 20%,#922eff55,transparent 45%),
+ radial-gradient(ellipse at 80% 50%,#ff3c9950,transparent 45%),
+ #100d20;
+}
+.tag{
+ display:inline-block;padding:8px 18px;
+ border:1px solid #ffffff35;border-radius:30px;
+ font-size:13px;margin-bottom:25px;color:#ffd4eb;
+}
+h1{font-size:clamp(43px,8vw,82px);line-height:1.08;
+ letter-spacing:-4px;margin-bottom:25px}
+.color-text{
+ background:linear-gradient(90deg,#ff68a8,#a77aff,#5db8ff);
+ -webkit-background-clip:text;color:transparent;
+}
+.hero p{max-width:650px;margin:0 auto 30px;color:#c7bfd8;font-size:18px}
+.btn{
+ display:inline-block;padding:14px 26px;border-radius:40px;
+ background:linear-gradient(100deg,#ff4d9b,#884cff);
+ font-weight:bold;margin:6px;transition:.3s;
+}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.15)}
+.btn-outline{border:1px solid #ffffff55;background:transparent}
+section{padding:85px 0}
+.section-title{text-align:center;margin-bottom:45px}
+.section-title h2{font-size:clamp(30px,5vw,46px);letter-spacing:-1.5px}
+.section-title p{color:#aaa1bb;margin-top:10px}
+.services{
+ display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+}
+.card{
+ background:#19152b;border:1px solid #ffffff12;
+ border-radius:20px;padding:26px 21px;transition:.3s;
+}
+.card:hover{transform:translateY(-7px);border-color:#bc65ff}
+.card .emoji{font-size:32px;margin-bottom:17px}
+.card h3{font-size:19px;margin-bottom:9px}
+.card p{font-size:14px;color:#aaa1bb}
+.creators{
+ background:linear-gradient(120deg,#401a74,#9c286d,#382080);
+ border-radius:30px;padding:60px 35px;text-align:center;
+}
+.big-number{font-size:90px;font-weight:900;line-height:1.1}
+.creators p{max-width:650px;margin:15px auto 25px;color:#f2dff7}
+.stats{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:20px;margin-top:50px;text-align:center;
+}
+.stat strong{font-size:30px;display:block}
+.stat span{font-size:13px;color:#c5b8dc}
+.why-grid{
+ display:grid;grid-template-columns:repeat(2,1fr);gap:20px;
+}
+.why-item{padding:20px;background:#19152b;border-radius:15px}
+.why-item strong{display:block;margin-bottom:5px}
+.why-item p{color:#aaa1bb;font-size:14px}
+.contact{
+ background:radial-gradient(ellipse at 50% 0%,#6e2da755,transparent 60%),#151027;
+}
+.contact-box{
+ max-width:700px;margin:auto;padding:35px;
+ background:#1d1733;border:1px solid #ffffff20;
+ border-radius:24px;
+}
+form{display:grid;gap:15px;margin-top:25px}
+input,select,textarea{
+ width:100%;padding:15px;border-radius:10px;
+ border:1px solid #ffffff20;background:#100d20;
+ color:white;font-size:15px;font-family:inherit;
+}
+textarea{min-height:120px;resize:vertical}
+input:focus,textarea:focus,select:focus{
+ outline:1px solid #bc65ff;
+}
+form button{border:0;cursor:pointer;font-size:16px}
+.contact-info{text-align:center;margin-top:25px;color:#c3b8d2}
+.contact-info a{color:#ff77bd}
+footer{padding:30px 0;text-align:center;border-top:1px solid #ffffff15;color:#aaa1bb}
+footer strong{color:white}
+@media(max-width:850px){
+ .services{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+ .navlinks{gap:12px;font-size:12px}
+ .logo{font-size:19px}
+ h1{letter-spacing:-2px}
+ .hero{padding:75px 0}
+ section{padding:60px 0}
+ .services{grid-template-columns:1fr}
+ .stats{grid-template-columns:1fr}
+ .creators{padding:40px 20px}
+ .contact-box{padding:23px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="container">
+  <nav>
+   <a href="#" class="logo">PAPER <span>ROCKET.</span> 🚀</a>
+   <div class="navlinks">
+    <a href="#services">Services</a>
+    <a href="#creators">Creators</a>
+    <a href="#contact">Contact</a>
+   </div>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="container">
+  <span class="tag">🚀 GURGAON'S CREATIVE DIGITAL MARKETING AGENCY</span>
+  <h1>We Make Brands<br><span class="color-text">Fly Higher.</span></h1>
+  <p>
+   From powerful social media strategies to influencer collaborations,
+   we help businesses build their presence, reach more people and grow faster.
+  </p>
+  <a href="#contact" class="btn">Let's Grow Your Brand ↗</a>
+  <a href="#services" class="btn btn-outline">Explore Services</a>
+ </div>
+</section>
+
+<section id="services">
+ <div class="container">
+  <div class="section-title">
+   <h2>What We <span class="color-text">Do Best.</span></h2>
+   <p>Everything your brand needs to grow in the digital world.</p>
+  </div>
+  <div class="services">
+
+   <div class="card">
+    <div class="emoji">📱</div>
+    <h3>Social Media Management</h3>
+    <p>Build your brand identity with consistent content, creative strategies and audience engagement.</p>
+   </div>
+
+   <div class="card">
+    <div class="emoji">📸</div>
+    <h3>Instagram Marketing</h3>
+    <p>Grow your Instagram presence with engaging content and targeted campaigns.</p>
+   </div>
+
+   <div class="card">
+    <div class="emoji">👥</div>
+    <h3>Facebook Marketing</h3>
+    <p>Reach the right audience and build stronger customer relationships.</p>
+   </div>
+
+   <div class="card">
+    <div class="emoji">🎯</div>
+    <h3>Google Ads Management</h3>
+    <p>Drive targeted traffic, generate leads and increase conversions.</p>
+   </div>
+
+   <div class="card">
+    <div class="emoji">🔍</div>
+    <h3>SEO Services</h3>
+    <p>Improve your search visibility and help customers discover your business.</p>
+   </div>
+
+   <div class="card">
+    <div class="emoji">🎬</div>
+    <h3>Reel Creation</h3>
+    <p>Make scroll-stopping short videos that capture attention and tell your story.</p>
+   </div>
+
+   <div class="card">
+    <div class="emoji">🌟</div>
+    <h3>Influencer Marketing</h3>
+    <p>Collaborate with popular creators to promote your brand authentically.</p>
+   </div>
+
+   <div class="card">
+    <div class="emoji">🚀</div>
+    <h3>Complete Digital Marketing</h3>
+    <p>One partner for your complete online marketing and brand growth strategy.</p>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<section id="creators">
+ <div class="container">
+  <div class="creators">
+   <span class="tag">OUR CREATOR COMMUNITY</span>
+   <div class="big-number">50+</div>
+   <h2>Creators. One Powerful Network.</h2>
+   <p>
+    We have a network of 50+ popular Instagram and Facebook creators.
+    We connect ambitious brands with creators who can bring their
+    stories to life and help them reach new audiences.
+   </p>
+   <a href="#contact" class="btn">Collaborate With Our Creators ↗</a>
+   <div class="stats">
+    <div class="stat"><strong>50+</strong><span>Social Media Creators</span></div>
+    <div class="stat"><strong>360°</strong><span>Marketing Solutions</span></div>
+    <div class="stat"><strong>1</strong><span>Partner for Your Brand</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="container">
+  <div class="section-title">
+   <h2>Why <span class="color-text">Paper Rocket?</span></h2>
+   <p>Creative minds. Smart strategies. Strong collaborations.</p>
+  </div>
+  <div class="why-grid">
+   <div class="why-item">
+    <strong>🌟 50+ Creator Network</strong>
+    <p>Access to a growing network of Instagram and Facebook creators.</p>
+   </div>
+   <div class="why-item">
+    <strong>🎨 Creative First</strong>
+    <p>Fresh content ideas and strategies that help your brand stand out.</p>
+   </div>
+   <div class="why-item">
+    <strong>📈 Growth Focused</strong>
+    <p>Marketing campaigns designed around your business goals.</p>
+   </div>
+   <div class="why-item">
+    <strong>🤝 One-Stop Solution</strong>
+    <p>Multiple digital marketing services under one roof.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="container">
+  <div class="section-title">
+   <h2>Let's Make Your Brand <span class="color-text">Fly.</span></h2>
+   <p>Have a business? Let's talk about your next big move.</p>
+  </div>
+
+  <div class="contact-box">
+   <h2>Start a Collaboration 🤝</h2>
+   <p style="color:#aaa1bb;margin-top:8px">
+    Tell us about your brand and what you're looking for.
+   </p>
+
+   <form id="contactForm">
+    <input name="brand" placeholder="Brand / Company Name" required>
+    <input name="name" placeholder="Your Name" required>
+    <input name="email" type="email" placeholder="Your Email Address" required>
+    <input name="phone" type="tel" placeholder="Phone / WhatsApp Number">
+    <select name="service" required>
+     <option value="">Select a Service</option>
+     <option>Social Media Management</option>
+     <option>Instagram Marketing</option>
+     <option>Facebook Marketing</option>
+     <option>Google Ads Management</option>
+     <option>SEO Services</option>
+     <option>Reel Creation</option>
+     <option>Influencer Marketing</option>
+     <option>Complete Digital Marketing</option>
+    </select>
+    <textarea name="message" placeholder="Tell us about your requirements..."></textarea>
+    <button type="submit" class="btn">Send Your Enquiry ↗</button>
+   </form>
+
+   <div class="contact-info">
+    <p>📍 Gurgaon, India</p>
+    <p>✉️ <a href="mailto:45abhaysharma@gmail.com">45abhaysharma@gmail.com</a></p>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container">
+  <strong>PAPER ROCKET 🚀</strong>
+  <p>Making Brands Fly Higher.</p>
+  <p>© 2026 Paper Rocket. All Rights Reserved.</p>
+  <p>Gurgaon, India</p>
+ </div>
+</footer>
+
+<script>
+// Replace this value after deploying the Google Apps Script as a Web App.
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzj1Pc267n8B1hdTHii7kjKOBQRoWAuWIuxL-VDHTRY9ht0l4qhZSY0K8SawCuW6e2sLA/exec";
+
+const contactForm = document.getElementById("contactForm");
+const submitButton = contactForm.querySelector('button[type="submit"]');
+let formStatus = document.getElementById("formStatus");
+if (!formStatus) {
+  formStatus = document.createElement("p");
+  formStatus.id = "formStatus";
+  formStatus.setAttribute("role", "status");
+  formStatus.style.cssText = "margin-top:12px;text-align:center;font-size:14px;color:#ffd4eb";
+  contactForm.appendChild(formStatus);
+}
+
+contactForm.addEventListener("submit", async function(e) {
+  e.preventDefault();
+  if (GOOGLE_SCRIPT_URL.includes("PASTE_YOUR_")) {
+    formStatus.textContent = "The form connection is not configured yet. Please try again later.";
+    return;
+  }
+
+  const formData = new FormData(contactForm);
+  const payload = new URLSearchParams();
+  ["brand", "name", "email", "phone", "service", "message"].forEach(key => {
+    payload.append(key, formData.get(key) || "");
+  });
+
+  submitButton.disabled = true;
+  submitButton.textContent = "Submitting...";
+  formStatus.textContent = "Sending your enquiry...";
+
+  try {
+    // no-cors is used because Apps Script Web Apps do not expose a normal
+    // cross-origin response to a static website. The POST is still delivered.
+    await fetch(GOOGLE_SCRIPT_URL, {
+      method: "POST",
+      mode: "no-cors",
+      body: payload
+    });
+    formStatus.textContent = "Thank you! Your enquiry has been submitted.";
+    contactForm.reset();
+  } catch (error) {
+    formStatus.textContent = "We couldn't send your enquiry. Please try again or email us directly.";
+  } finally {
+    submitButton.disabled = false;
+    submitButton.textContent = "Send Your Enquiry ↗";
+  }
+});
+</script>
+
+</body>
+</html>
